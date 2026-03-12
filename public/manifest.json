@@ -1,0 +1,21 @@
+{
+  "name": "MilliyTest Web App",
+  "short_name": "MilliyTest",
+  "description": "Eng yirik online sertifikat va mock testlar platformasi.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F3F4F6",
+  "theme_color": "#2563EB",
+  "icons": [
+    {
+      "src": "/aroundlogo.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "/aroundlogo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
